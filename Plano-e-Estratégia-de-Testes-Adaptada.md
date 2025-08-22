@@ -72,13 +72,30 @@ Validar o fluxo completo de reservas de mesas (API), verificando se está de aco
 | :- | :- | :- |
 ||||
 
-**6. Automação de Testes**
+## **6. Automação de Testes**
 
-
+**US01 – Cadastro de reserva**
 |**ID**|**Condição**|**Resultado Esperado**|**Camada**|
 | :- | :- | :- | :- |
-|AT01|Cadastro de reserva com dados válidos|Reserva realizada com sucesso|API, Web|
-|AT02||||
+|AT01|Criar reserva com data de hoje e dados válidos|Reserva realizada com sucesso|API, Web|
+|AT02|Criar reserva com data futura e dados válidos|Reserva realizada com sucesso|API, Web|
+|AT03|Tentar criar reserva com CPF que já possui reserva ativa|Erro|API, Web|
+|AT04|Tentar criar reserva para uma data que já preenchida com 5 reservas|Erro|API, Web|
+|AT05|Tentar criar reserva com CPF inválido|Erro|API, Web|
+|AT06|Tentar criar reserva sem nome|Erro|API, Web|
+|AT07|Tentar criar reserva sem cpf|Erro|API, Web|
+|AT08|Tentar criar reserva sem celular|Erro|API, Web|
+|AT09|Tentar criar reserva sem passar quantidade de pessoas|Erro|API, Web|
+|AT10|Tentar criar reserva com quantidade de pessoas < 1 ou > 4 |Erro|API, Web|
+|AT11|Tentar criar reserva sem data|Erro|API, Web|
+
+**US02 – Gerenciar reservas (Administrador)**
+|**ID**|**Condição**|**Resultado Esperado**|**Camada**|
+| :- | :- | :- | :- |
+|AT01|Fazer login com credenciais válidas|Sucesso|API, Web|
+|AT02|Fazer login com credenciais inválidas|Erro|API, Web|
+|AT03|Ao entrar no painel com credenciais válidas, deve mostrar a lista de reservas do dia|Sucesso, com listagem de reservas do dia atual|API, WEB|
+
 
 ## **7. Mapeamento dos Dados de Teste**
 
