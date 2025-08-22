@@ -98,8 +98,8 @@ Validar o fluxo completo de reservas de mesas (API), verificando se está de aco
 
 |**ID**|**Defeito**|**Camada**|
 | :- | :- | :- |
-|DC01|Destaque “Total Reservas” - Deve ser Total Reservas Ativas e mostrar o total de reservas ativas (hoje está retornando total geral - Ativas + Expiradas)|Web|
-|DC02|Destaque “ Top 3 datas com Mais Reservas” não está apresentando as datas|Web|
+|DC01(CT04)|Destaque “Total Reservas” - Deve ser Total Reservas Ativas e mostrar o total de reservas ativas (hoje está retornando total geral - Ativas + Expiradas)|Web|
+|DC02(CT07)|Destaque “ Top 3 datas com Mais Reservas” não está apresentando as datas|Web|
 
 
 
