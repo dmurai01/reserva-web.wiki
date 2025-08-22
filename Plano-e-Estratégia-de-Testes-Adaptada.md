@@ -1,4 +1,3 @@
-# Plano e Estratégiade Testes Adaptada
 Baseado na ISO-29119-3. 
 
 ## **1. Épico e Estimativa Geral de Esforço em Testes**
