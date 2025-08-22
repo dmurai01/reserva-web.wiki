@@ -1,7 +1,7 @@
-**Plano e Estratégiade Testes Adaptada**
+# Plano e Estratégiade Testes Adaptada
 Baseado na ISO-29119-3. 
 
-**1. Épico e Estimativa Geral de Esforço em Testes**
+## **1. Épico e Estimativa Geral de Esforço em Testes**
 
 Validar o fluxo completo de reservas de mesas (API), verificando se está de acordo com as regras de negócio, restrições, mensagens e disponibilidade.
 
@@ -10,7 +10,7 @@ Validar o fluxo completo de reservas de mesas (API), verificando se está de aco
 - Validar integração da API com Aplicação Web.
 
 
-**2. User Stories** 
+## **2. User Stories** 
 
 |**Código**|**Descrição**|**Esforço**|
 | :-: | :-: | :-: |
@@ -18,7 +18,7 @@ Validar o fluxo completo de reservas de mesas (API), verificando se está de aco
 |US02|Admin - Acessar painel logado para visualizar reservas cadastradas|Médio|
 
 
-**3. Condições de Teste e Camadas**
+## **3. Condições de Teste e Camadas**
 
 **US01 – Cadastro de reserva**
 
@@ -50,7 +50,7 @@ Validar o fluxo completo de reservas de mesas (API), verificando se está de aco
 |CT07|Box de destaques no Admin (Reservas Hoje, Total Reservas, Top 3 datas com mais reservas)|*Reservas Hoje*: Deve mostrar a quantidade de reservas do dia<br>*Total Reservas*: Deve mostrar a quantidade todas de reservas cadastradas<br>*Top 3*: Deve mostrar as 3 datas com mais reservas|WEB, API|
 
 
-**4. Missões de Teste Exploratório**
+## **4. Missões de Teste Exploratório**
 
 - **Missão 1:** \
   **Explore** o fluxo de cadastro de reserva na Web\
@@ -66,7 +66,7 @@ Validar o fluxo completo de reservas de mesas (API), verificando se está de aco
   **Para** verificar controle de acesso, mensagens de erro e consistência na apresentação dos dados
 
 
-**5. Testes Não-Funcionais**
+## **5. Testes Não-Funcionais**
 
 
 |**Tipo**|**Teste**|**Resultado Esperado**|
@@ -81,13 +81,13 @@ Validar o fluxo completo de reservas de mesas (API), verificando se está de aco
 |AT01|Cadastro de reserva com dados válidos|Reserva realizada com sucesso|API, Web|
 |AT02||||
 
-**7. Mapeamento dos Dados de Teste**
+## **7. Mapeamento dos Dados de Teste**
 
 |**Dado**|**Tipo**|**Responsável**|**Status**|
 | :- | :- | :- | :- |
 |||||
 
-**8. Defeitos Conhecidos**
+## **8. Defeitos Conhecidos**
 
 **US01 – Cadastro de reserva**
 
